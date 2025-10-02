@@ -1,0 +1,15 @@
+# .github/CODEOWNERS
+# format: <pattern> <owner> <owner> ...
+# owners can be users (@lester) or teams (@org/team-name)
+
+# Everything in config/ requires lead approval
+/config/ @your-org/your-team @your-github-username
+
+# Sensitive deployment scripts
+/deploy/ @your-github-username
+
+# Specific file
+/src/core/critical_file.py @your-github-username
+
+# default owners for other code
+* @your-org/dev-team
